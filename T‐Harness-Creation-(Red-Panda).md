@@ -18,7 +18,7 @@ wire wrap
 
 # Wiring Diagram
 
-<img width="1439" height="1286" alt="image" src="https://github.com/user-attachments/assets/e860a4c1-eea5-49dd-a421-c988d3c3675d" />
+<img width="1439" height="1286" src="https://github.com/user-attachments/assets/a5e8af08-540a-4a21-9bfa-886ce9fb421d" />
 
 # Notes
 
