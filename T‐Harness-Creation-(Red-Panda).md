@@ -19,3 +19,7 @@ wire wrap
 # Wiring Diagram
 
 <img width="1439" height="1286" alt="image" src="https://github.com/user-attachments/assets/e860a4c1-eea5-49dd-a421-c988d3c3675d" />
+
+# Notes
+
+MX34032NF4 is a right-angle through-hole connector. You can fit the individual crimped wires on to the corresponding through-hole pin and secure with heat shrink tubing.
